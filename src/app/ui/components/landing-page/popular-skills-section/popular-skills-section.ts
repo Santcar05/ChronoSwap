@@ -1,6 +1,7 @@
-import { Component } from '@angular/core';
+import { Component, OnInit } from '@angular/core';
 import { SkillCard } from '../skill-card/skill-card';
 import { CommonModule } from '@angular/common';
+import { LanguageService } from '../../../../services/languages/language-service';
 
 @Component({
   selector: 'app-popular-skills-section',
@@ -8,53 +9,50 @@ import { CommonModule } from '@angular/common';
   templateUrl: './popular-skills-section.html',
   styleUrl: './popular-skills-section.css',
 })
-export class PopularSkillsSection {
+export class PopularSkillsSection implements OnInit {
   visibleCards = 3;
   currentIndex = 0;
 
   skills = [
     {
-      category: 'Technology',
-      title: 'Web Development',
-      description:
-        'Master HTML, CSS, React, and more. Find mentors for code reviews or build a portfolio project together.',
+      category: 'SKILLS.CATEGORIES.TECHNOLOGY',
+      title: 'SKILLS.TITLES.WEB_DEV',
+      description: 'SKILLS.DESCRIPTIONS.WEB_DEV',
       communityCount: '1,240+',
       icon: '</>',
     },
     {
-      category: 'Design',
-      title: 'Graphic Design',
-      description:
-        'Learn the fundamentals of graphic design and create stunning visuals for your projects.',
+      category: 'SKILLS.CATEGORIES.DESIGN',
+      title: 'SKILLS.TITLES.GRAPHIC_DESIGN',
+      description: 'SKILLS.DESCRIPTIONS.GRAPHIC_DESIGN',
       communityCount: '1,240+',
       icon: '</>',
     },
     {
-      category: 'Business',
-      title: 'Entrepreneurship',
-      description:
-        'Learn the secrets of entrepreneurship and start your own business with confidence.',
+      category: 'SKILLS.CATEGORIES.BUSINESS',
+      title: 'SKILLS.TITLES.ENTREPRENEURSHIP',
+      description: 'SKILLS.DESCRIPTIONS.ENTREPRENEURSHIP',
       communityCount: '1,240+',
       icon: '</>',
     },
     {
-      category: 'Marketing',
-      title: 'Digital Marketing',
-      description: 'Unlock the power of digital marketing and grow your business online.',
+      category: 'SKILLS.CATEGORIES.MARKETING',
+      title: 'SKILLS.TITLES.DIGITAL_MARKETING',
+      description: 'SKILLS.DESCRIPTIONS.DIGITAL_MARKETING',
       communityCount: '1,240+',
       icon: '</>',
     },
     {
-      category: 'Development',
-      title: 'Software Development',
-      description: 'Master the art of software development and create innovative solutions.',
+      category: 'SKILLS.CATEGORIES.DEVELOPMENT',
+      title: 'SKILLS.TITLES.SOFTWARE_DEV',
+      description: 'SKILLS.DESCRIPTIONS.SOFTWARE_DEV',
       communityCount: '1,240+',
       icon: '</>',
     },
     {
-      category: 'Photography',
-      title: 'Photography Basics',
-      description: 'Capture stunning photos and learn the essentials of photography.',
+      category: 'SKILLS.CATEGORIES.PHOTOGRAPHY',
+      title: 'SKILLS.TITLES.PHOTOGRAPHY',
+      description: 'SKILLS.DESCRIPTIONS.PHOTOGRAPHY',
       communityCount: '1,240+',
       icon: '</>',
     },
@@ -74,5 +72,17 @@ export class PopularSkillsSection {
     } else {
       this.currentIndex = this.skills.length - this.visibleCards;
     }
+  }
+
+  //
+  constructor(public translateService: LanguageService) {}
+  ngOnInit() {
+    this.translateService.loadTranslations('en');
+  }
+
+  toggleLanguage() {
+    const nextLang = this.translateService.currentLanguage === 'en' ? 'es' : 'en';
+
+    this.translateService.loadTranslations(nextLang);
   }
 }

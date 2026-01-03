@@ -2,8 +2,168 @@
   "NAV": {
     "HOME": "Inicio",
     "ABOUT": "Acerca de",
-    "LANGUAGE": "EN",
+    "LANGUAGE": "English",
     "LOGIN": "Iniciar sesión",
     "SIGNUP": "Registrarse"
+  },
+  "HERO": {
+    "BADGE": "La comunidad primero",
+
+    "TITLE_1": "Intercambia tiempo.",
+    "TITLE_2": "Comparte talento.",
+    "TITLE_3": "Crece en comunidad.",
+
+    "DESCRIPTION": "Únete a una comunidad de personas con intereses similares que comparten la pasión por aprender y compartir su conocimiento. Descubre nuevas habilidades, conecta con otros y crece en conjunto.",
+
+    "BUTTONS": {
+      "START": "Comenzar intercambio",
+      "HOW_IT_WORKS": "Cómo funciona"
+    }
+  },
+  "HOW_WORKS": {
+    "BADGE": "PROCESO SIMPLE",
+    "TITLE": "Cómo funciona",
+    "DESCRIPTION": "Aprender y compartir habilidades es fácil con nuestro sistema de banco de tiempo. Sigue estos simples pasos para comenzar.",
+
+    "STEPS": {
+      "1": {
+        "TITLE": "Ofrece una habilidad",
+        "DESCRIPTION": "Enumera lo que puedes enseñar, ya sea clases de guitarra, ayuda con programación o consejos de jardinería. Por cada hora que enseñes, ganas un crédito de tiempo."
+      },
+      "2": {
+        "TITLE": "Encuentra un estudiante",
+        "DESCRIPTION": "Explora una variedad de habilidades ofrecidas por miembros de la comunidad. Usa tus créditos de tiempo para reservar sesiones con otros. ¡Así de simple!"
+      },
+      "3": {
+        "TITLE": "Recibe recompensas",
+        "DESCRIPTION": "Después de completar una sesión, tanto profesores como estudiantes se califican entre sí. Esto ayuda a mantener una comunidad confiable y experiencias de aprendizaje de calidad."
+      }
+    }
+  },
+  "POPULAR_SKILLS": {
+    "TITLE": "Explora habilidades más demandadas",
+    "DESCRIPTION": "Descubre una variedad de habilidades que los miembros de nuestra comunidad desean aprender y compartir.",
+
+    "CATEGORIES": {
+      "TECH": "Tecnología",
+      "MUSIC": "Música",
+      "LIFESTYLE": "Estilo de vida"
+    },
+
+    "SKILLS": {
+      "WEB_DEV": {
+        "TITLE": "Desarrollo Web",
+        "DESCRIPTION": "Aprende a crear sitios web modernos y responsivos usando las últimas tecnologías."
+      },
+      "GUITAR": {
+        "TITLE": "Clases de guitarra",
+        "DESCRIPTION": "Domina la guitarra acústica o eléctrica con la guía de músicos experimentados."
+      },
+      "YOGA": {
+        "TITLE": "Yoga y bienestar",
+        "DESCRIPTION": "Mejora tu flexibilidad, equilibrio y salud mental con sesiones guiadas de yoga."
+      }
+    }
+  },
+  "TESTIMONIAL": {
+    "TITLE": "Personas reales, intercambios reales",
+    "MESSAGE": "“Aprender mediante el intercambio de tiempo cambió por completo la forma en que desarrollo mis habilidades. La comunidad se siente auténtica, solidaria e inspiradora.”",
+
+    "AUTHOR": {
+      "NAME": "John Doe",
+      "ROLE": "Desarrollador Web"
+    }
+  },
+  "FREE_ACCOUNT": {
+    "TITLE": "¿Listo para unirte a la comunidad?",
+    "CTA": "Comenzar a intercambiar",
+
+    "ADVANTAGES": {
+      "FREE": "100% Gratis para unirse",
+      "VERIFIED": "Comunidad verificada",
+      "SECURE": "Intercambios seguros"
+    }
+  },
+  "INFO": {
+    "TITLE_1": "Intercambia tiempo,",
+    "TITLE_2": "Domina nuevas habilidades",
+    "DESCRIPTION": "Únete a una comunidad de personas con ideas afines que comparten la pasión por aprender y compartir su conocimiento.",
+
+    "ADVANTAGES": {
+      "VERIFIED": {
+        "TITLE": "Comunidad verificada",
+        "SUBTITLE": "Banco de tiempo",
+        "DESCRIPTION": "1 hora = 1 crédito de tiempo"
+      },
+      "SECURE": {
+        "TITLE": "Intercambios seguros",
+        "SUBTITLE": "Miembros confiables",
+        "DESCRIPTION": "Califica tu experiencia después de cada lección"
+      }
+    }
+  },
+  "AUTH": {
+    "TABS": {
+      "SIGNUP": "Registrarse",
+      "LOGIN": "Iniciar sesión"
+    },
+
+    "SIGNUP": {
+      "TITLE": "Crear cuenta",
+      "SUBTITLE": "Únete a la comunidad y comienza a intercambiar.",
+      "BUTTON": "Registrarse"
+    },
+
+    "LOGIN": {
+      "TITLE": "Bienvenido de nuevo",
+      "SUBTITLE": "Inicia sesión para continuar intercambiando.",
+      "BUTTON": "Iniciar sesión",
+      "FORGOT": "¿Olvidaste tu contraseña?"
+    },
+
+    "PLACEHOLDERS": {
+      "FULL_NAME": "Nombre completo",
+      "EMAIL": "Correo electrónico",
+      "PASSWORD": "Contraseña"
+    },
+
+    "SOCIAL": {
+      "DIVIDER": "O CONTINÚA CON",
+      "GOOGLE": "Google",
+      "FACEBOOK": "Facebook"
+    },
+
+    "TERMS": {
+      "TEXT": "Al registrarte, aceptas nuestros",
+      "TOS": "Términos del servicio",
+      "AND": "y",
+      "PRIVACY": "Política de privacidad"
+    }
+  },
+  "SKILLS": {
+    "CATEGORIES": {
+      "TECHNOLOGY": "Tecnología",
+      "DESIGN": "Diseño",
+      "BUSINESS": "Negocios",
+      "MARKETING": "Marketing",
+      "DEVELOPMENT": "Desarrollo",
+      "PHOTOGRAPHY": "Fotografía"
+    },
+    "TITLES": {
+      "WEB_DEV": "Desarrollo Web",
+      "GRAPHIC_DESIGN": "Diseño Gráfico",
+      "ENTREPRENEURSHIP": "Emprendimiento",
+      "DIGITAL_MARKETING": "Marketing Digital",
+      "SOFTWARE_DEV": "Desarrollo de Software",
+      "PHOTOGRAPHY": "Fundamentos de Fotografía"
+    },
+    "DESCRIPTIONS": {
+      "WEB_DEV": "Domina HTML, CSS, React y más. Encuentra mentores para revisar tu código o crear proyectos juntos.",
+      "GRAPHIC_DESIGN": "Aprende los fundamentos del diseño gráfico y crea visuales impactantes para tus proyectos.",
+      "ENTREPRENEURSHIP": "Aprende los secretos del emprendimiento y crea tu propio negocio con confianza.",
+      "DIGITAL_MARKETING": "Descubre el poder del marketing digital y haz crecer tu negocio en línea.",
+      "SOFTWARE_DEV": "Domina el arte del desarrollo de software y crea soluciones innovadoras.",
+      "PHOTOGRAPHY": "Captura fotos increíbles y aprende los conceptos esenciales de la fotografía."
+    }
   }
 }

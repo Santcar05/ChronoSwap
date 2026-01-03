@@ -1,19 +1,27 @@
 <section class="testimonial-section dots-background">
   <!-- Left content -->
   <div class="left-content-container">
-    <h2>Real people, real exchanges</h2>
+    <h2>
+      {{ translateService.translate('TESTIMONIAL.TITLE') }}
+    </h2>
+
     <p class="description">
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia, nobis. Quis id voluptates"
+      {{ translateService.translate('TESTIMONIAL.MESSAGE') }}
     </p>
 
     <div class="author">
       <img src="avatar.png" alt="Author Image" class="author-image" />
       <div class="author-details">
-        <span class="author-name">John Doe</span>
-        <span class="author-job">Web Developer</span>
+        <span class="author-name">
+          {{ translateService.translate('TESTIMONIAL.AUTHOR.NAME') }}
+        </span>
+        <span class="author-job">
+          {{ translateService.translate('TESTIMONIAL.AUTHOR.ROLE') }}
+        </span>
       </div>
     </div>
   </div>
+
   <!-- Right content -->
   <div class="right-content-container">
     <app-free-account-card></app-free-account-card>

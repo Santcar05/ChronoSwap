@@ -1,8 +1,12 @@
 <section class="popular-skills-section">
-  <h2>Explore In-Demand Skills</h2>
+  <h2>
+    {{ translateService.translate('POPULAR_SKILLS.TITLE') }}
+  </h2>
+
   <p class="description">
-    Discover a variety of skills that our community members are eager to learn and share.
+    {{ translateService.translate('POPULAR_SKILLS.DESCRIPTION') }}
   </p>
+
   <div class="skills-carousel">
     <button class="nav-btn left" (click)="prev()">‹</button>
 
@@ -13,9 +17,9 @@
       >
         <div class="carousel-slide" *ngFor="let skill of skills">
           <app-skill-card
-            [category]="skill.category"
-            [title]="skill.title"
-            [description]="skill.description"
+            [category]="translateService.translate(skill.category)"
+            [title]="translateService.translate(skill.title)"
+            [description]="translateService.translate(skill.description)"
             [communityCount]="skill.communityCount"
             [icon]="skill.icon"
           ></app-skill-card>

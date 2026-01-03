@@ -1,21 +1,39 @@
 <div class="free-account-card">
-  <h2>Ready to join the community?</h2>
+  <h2>
+    {{ translateService.translate('FREE_ACCOUNT.TITLE') }}
+  </h2>
 
   <div class="advantages">
     <div class="advantage-item">
-      <span class="material-symbols-outlined check-icon"><img src="checked.png" alt="" /></span>
-      <span class="text">100% Free to Join</span>
+      <span class="material-symbols-outlined check-icon">
+        <img src="checked.png" alt="" />
+      </span>
+      <span class="text">
+        {{ translateService.translate('FREE_ACCOUNT.ADVANTAGES.FREE') }}
+      </span>
     </div>
 
     <div class="advantage-item">
-      <span class="material-symbols-outlined check-icon"><img src="checked.png" alt="" /></span>
-      <span class="text">Verified Community</span>
-    </div>
-    <div class="advantage-item">
-      <span class="material-symbols-outlined check-icon"><img src="checked.png" alt="" /></span>
-      <span class="text">Secure Exchanges</span>
+      <span class="material-symbols-outlined check-icon">
+        <img src="checked.png" alt="" />
+      </span>
+      <span class="text">
+        {{ translateService.translate('FREE_ACCOUNT.ADVANTAGES.VERIFIED') }}
+      </span>
     </div>
 
-    <app-special-button content="Start Swapping" route="/start-swapping"></app-special-button>
+    <div class="advantage-item">
+      <span class="material-symbols-outlined check-icon">
+        <img src="checked.png" alt="" />
+      </span>
+      <span class="text">
+        {{ translateService.translate('FREE_ACCOUNT.ADVANTAGES.SECURE') }}
+      </span>
+    </div>
+
+    <app-special-button
+      [content]="translateService.translate('FREE_ACCOUNT.CTA')"
+      route="/start-swapping"
+    ></app-special-button>
   </div>
 </div>

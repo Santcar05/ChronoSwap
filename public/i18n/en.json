@@ -2,8 +2,168 @@
   "NAV": {
     "HOME": "Home",
     "ABOUT": "About",
-    "LANGUAGE": "ES",
+    "LANGUAGE": "Español",
     "LOGIN": "Log In",
     "SIGNUP": "Sign Up"
+  },
+  "HERO": {
+    "BADGE": "Community First",
+
+    "TITLE_1": "Exchange Time.",
+    "TITLE_2": "Share Talent.",
+    "TITLE_3": "Grow Together.",
+
+    "DESCRIPTION": "Join a community of like-minded individuals who share a passion for learning and sharing their knowledge. Discover new skills, connect with others, and grow together.",
+
+    "BUTTONS": {
+      "START": "Start Swapping",
+      "HOW_IT_WORKS": "How It Works"
+    }
+  },
+  "HOW_WORKS": {
+    "BADGE": "SIMPLE PROCESS",
+    "TITLE": "How It Works",
+    "DESCRIPTION": "Learning and sharing skills is easy with our time banking system. Follow these simple steps to get started.",
+
+    "STEPS": {
+      "1": {
+        "TITLE": "Offer a Skill",
+        "DESCRIPTION": "List what you can teach. Whether it’s guitar lessons, coding help, or gardening tips. For every hour you spend teaching, you earn one time credit."
+      },
+      "2": {
+        "TITLE": "Find a Student",
+        "DESCRIPTION": "Browse through a variety of skills offered by our community members. Use your earned time credits to book lessons with others. It's that simple!"
+      },
+      "3": {
+        "TITLE": "Get Paid",
+        "DESCRIPTION": "After completing a lesson, both teachers and students rate each other. This helps maintain a trustworthy community and ensures quality learning experiences."
+      }
+    }
+  },
+  "POPULAR_SKILLS": {
+    "TITLE": "Explore In-Demand Skills",
+    "DESCRIPTION": "Discover a variety of skills that our community members are eager to learn and share.",
+
+    "CATEGORIES": {
+      "TECH": "Technology",
+      "MUSIC": "Music",
+      "LIFESTYLE": "Lifestyle"
+    },
+
+    "SKILLS": {
+      "WEB_DEV": {
+        "TITLE": "Web Development",
+        "DESCRIPTION": "Learn to build modern and responsive websites using the latest technologies."
+      },
+      "GUITAR": {
+        "TITLE": "Guitar Lessons",
+        "DESCRIPTION": "Master acoustic or electric guitar with guidance from experienced musicians."
+      },
+      "YOGA": {
+        "TITLE": "Yoga & Wellness",
+        "DESCRIPTION": "Improve your flexibility, balance, and mental health through guided yoga sessions."
+      }
+    }
+  },
+  "TESTIMONIAL": {
+    "TITLE": "Real people, real exchanges",
+    "MESSAGE": "“Learning through time exchange has completely changed the way I grow my skills. The community feels real, supportive, and inspiring.”",
+
+    "AUTHOR": {
+      "NAME": "John Doe",
+      "ROLE": "Web Developer"
+    }
+  },
+  "FREE_ACCOUNT": {
+    "TITLE": "Ready to join the community?",
+    "CTA": "Start Swapping",
+
+    "ADVANTAGES": {
+      "FREE": "100% Free to Join",
+      "VERIFIED": "Verified Community",
+      "SECURE": "Secure Exchanges"
+    }
+  },
+  "INFO": {
+    "TITLE_1": "Exchange Time,",
+    "TITLE_2": "Master New Skills",
+    "DESCRIPTION": "Join a community of like-minded individuals who share a passion for learning and sharing their knowledge.",
+
+    "ADVANTAGES": {
+      "VERIFIED": {
+        "TITLE": "Verified Community",
+        "SUBTITLE": "Time Banking",
+        "DESCRIPTION": "1 hour = 1 time credit"
+      },
+      "SECURE": {
+        "TITLE": "Secure Exchanges",
+        "SUBTITLE": "Trusted Members",
+        "DESCRIPTION": "Rate your experience after each lesson"
+      }
+    }
+  },
+  "AUTH": {
+    "TABS": {
+      "SIGNUP": "Sign Up",
+      "LOGIN": "Log In"
+    },
+
+    "SIGNUP": {
+      "TITLE": "Create Account",
+      "SUBTITLE": "Join the community and start swapping.",
+      "BUTTON": "Sign Up"
+    },
+
+    "LOGIN": {
+      "TITLE": "Welcome Back",
+      "SUBTITLE": "Log in to continue swapping.",
+      "BUTTON": "Log In",
+      "FORGOT": "Forgot?"
+    },
+
+    "PLACEHOLDERS": {
+      "FULL_NAME": "Full Name",
+      "EMAIL": "Email Address",
+      "PASSWORD": "Password"
+    },
+
+    "SOCIAL": {
+      "DIVIDER": "OR CONTINUE WITH",
+      "GOOGLE": "Google",
+      "FACEBOOK": "Facebook"
+    },
+
+    "TERMS": {
+      "TEXT": "By signing up, you agree to our",
+      "TOS": "Terms of Service",
+      "AND": "and",
+      "PRIVACY": "Privacy Policy"
+    }
+  },
+  "SKILLS": {
+    "CATEGORIES": {
+      "TECHNOLOGY": "Technology",
+      "DESIGN": "Design",
+      "BUSINESS": "Business",
+      "MARKETING": "Marketing",
+      "DEVELOPMENT": "Development",
+      "PHOTOGRAPHY": "Photography"
+    },
+    "TITLES": {
+      "WEB_DEV": "Web Development",
+      "GRAPHIC_DESIGN": "Graphic Design",
+      "ENTREPRENEURSHIP": "Entrepreneurship",
+      "DIGITAL_MARKETING": "Digital Marketing",
+      "SOFTWARE_DEV": "Software Development",
+      "PHOTOGRAPHY": "Photography Basics"
+    },
+    "DESCRIPTIONS": {
+      "WEB_DEV": "Master HTML, CSS, React, and more. Find mentors for code reviews or build a portfolio project together.",
+      "GRAPHIC_DESIGN": "Learn the fundamentals of graphic design and create stunning visuals for your projects.",
+      "ENTREPRENEURSHIP": "Learn the secrets of entrepreneurship and start your own business with confidence.",
+      "DIGITAL_MARKETING": "Unlock the power of digital marketing and grow your business online.",
+      "SOFTWARE_DEV": "Master the art of software development and create innovative solutions.",
+      "PHOTOGRAPHY": "Capture stunning photos and learn the essentials of photography."
+    }
   }
 }

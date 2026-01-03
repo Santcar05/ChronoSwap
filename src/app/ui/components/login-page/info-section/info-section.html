@@ -1,35 +1,41 @@
 <section class="info-section">
-  <h2>Exchange Time,</h2>
-  <h2 class="blue-h2">Master New Skills</h2>
+  <h2>
+    {{ translateService.translate('INFO.TITLE_1') }}
+  </h2>
+  <h2 class="blue-h2">
+    {{ translateService.translate('INFO.TITLE_2') }}
+  </h2>
 
   <p class="description">
-    Join a community of like-minded individuals who share a passion for learning and sharing their
-    knowledge.
+    {{ translateService.translate('INFO.DESCRIPTION') }}
   </p>
+
   <!--
   <div class="info-advantages">
     <div class="advantage-item">
-      <span
-        ><span class="material-symbols-outlined advantage-icon">verified</span>Verified
-        Community</span
-      >
+      <span>
+        <span class="material-symbols-outlined advantage-icon">verified</span>
+        {{ translateService.translate('INFO.ADVANTAGES.VERIFIED.TITLE') }}
+      </span>
       <div class="advantage-divider">
-        <h5>Time Banking</h5>
-        <p>1 hour = 1 time credit</p>
+        <h5>{{ translateService.translate('INFO.ADVANTAGES.VERIFIED.SUBTITLE') }}</h5>
+        <p>{{ translateService.translate('INFO.ADVANTAGES.VERIFIED.DESCRIPTION') }}</p>
       </div>
     </div>
+
     <div class="advantage-item">
-      <span
-        ><span class="material-symbols-outlined advantage-icon">security</span>Secure
-        Exchanges</span
-      >
+      <span>
+        <span class="material-symbols-outlined advantage-icon">security</span>
+        {{ translateService.translate('INFO.ADVANTAGES.SECURE.TITLE') }}
+      </span>
       <div class="advantage-divider">
-        <h5>Trusted Members</h5>
-        <p>Rate your experience after each lesson</p>
+        <h5>{{ translateService.translate('INFO.ADVANTAGES.SECURE.SUBTITLE') }}</h5>
+        <p>{{ translateService.translate('INFO.ADVANTAGES.SECURE.DESCRIPTION') }}</p>
       </div>
     </div>
   </div>
--->
+  -->
+
   <!-- Video -->
   <div class="video-container">
     <video #bgVideo class="bg-video" autoplay loop playsinline muted>

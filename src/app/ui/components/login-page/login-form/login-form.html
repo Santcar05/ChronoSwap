@@ -2,9 +2,13 @@
   <div class="auth-card">
     <!-- Tabs -->
     <div class="tabs">
-      <button type="button" [class.active]="!isLogin" (click)="toggle('signup')">Sign Up</button>
+      <button type="button" [class.active]="!isLogin" (click)="toggle('signup')">
+        {{ translateService.translate('AUTH.TABS.SIGNUP') }}
+      </button>
 
-      <button type="button" [class.active]="isLogin" (click)="toggle('login')">Log In</button>
+      <button type="button" [class.active]="isLogin" (click)="toggle('login')">
+        {{ translateService.translate('AUTH.TABS.LOGIN') }}
+      </button>
 
       <span class="indicator" [class.right]="isLogin"></span>
     </div>
@@ -13,17 +17,27 @@
     <div class="content">
       <!-- ================= SIGN UP ================= -->
       <form class="form signup" [class.active]="!isLogin">
-        <h2>Create Account</h2>
-        <p>Join the community and start swapping.</p>
+        <h2>{{ translateService.translate('AUTH.SIGNUP.TITLE') }}</h2>
+        <p>{{ translateService.translate('AUTH.SIGNUP.SUBTITLE') }}</p>
 
         <div class="input-group">
           <span class="icon">👤</span>
-          <input type="text" name="signupFullName" placeholder="Full Name" [(ngModel)]="fullName" />
+          <input
+            type="text"
+            name="signupFullName"
+            [placeholder]="translateService.translate('AUTH.PLACEHOLDERS.FULL_NAME')"
+            [(ngModel)]="fullName"
+          />
         </div>
 
         <div class="input-group">
           <span class="icon">✉️</span>
-          <input type="email" name="signupEmail" placeholder="Email Address" [(ngModel)]="email" />
+          <input
+            type="email"
+            name="signupEmail"
+            [placeholder]="translateService.translate('AUTH.PLACEHOLDERS.EMAIL')"
+            [(ngModel)]="email"
+          />
         </div>
 
         <div class="input-group">
@@ -31,22 +45,29 @@
           <input
             type="password"
             name="signupPassword"
-            placeholder="Password"
+            [placeholder]="translateService.translate('AUTH.PLACEHOLDERS.PASSWORD')"
             [(ngModel)]="password"
           />
         </div>
 
-        <button type="button" class="primary-btn" (click)="signup()">Sign Up →</button>
+        <button type="button" class="primary-btn" (click)="signup()">
+          {{ translateService.translate('AUTH.SIGNUP.BUTTON') }} →
+        </button>
       </form>
 
       <!-- ================= LOGIN ================= -->
       <form class="form login" [class.active]="isLogin">
-        <h2>Welcome Back</h2>
-        <p>Log in to continue swapping.</p>
+        <h2>{{ translateService.translate('AUTH.LOGIN.TITLE') }}</h2>
+        <p>{{ translateService.translate('AUTH.LOGIN.SUBTITLE') }}</p>
 
         <div class="input-group">
           <span class="icon">✉️</span>
-          <input type="email" name="loginEmail" placeholder="Email Address" [(ngModel)]="email" />
+          <input
+            type="email"
+            name="loginEmail"
+            [placeholder]="translateService.translate('AUTH.PLACEHOLDERS.EMAIL')"
+            [(ngModel)]="email"
+          />
         </div>
 
         <div class="input-group">
@@ -54,29 +75,41 @@
           <input
             type="password"
             name="loginPassword"
-            placeholder="Password"
+            [placeholder]="translateService.translate('AUTH.PLACEHOLDERS.PASSWORD')"
             [(ngModel)]="password"
           />
         </div>
 
-        <a class="forgot">Forgot?</a>
+        <a class="forgot">
+          {{ translateService.translate('AUTH.LOGIN.FORGOT') }}
+        </a>
 
-        <button type="button" class="primary-btn" (click)="login()">Log In →</button>
+        <button type="button" class="primary-btn" (click)="login()">
+          {{ translateService.translate('AUTH.LOGIN.BUTTON') }} →
+        </button>
       </form>
     </div>
 
     <!-- Social -->
-    <div class="divider">OR CONTINUE WITH</div>
+    <div class="divider">
+      {{ translateService.translate('AUTH.SOCIAL.DIVIDER') }}
+    </div>
 
     <div class="socials">
-      <button type="button" class="social google" (click)="googleLogin()">Google</button>
-      <button type="button" class="social facebook" (click)="facebookLogin()">Facebook</button>
+      <button type="button" class="social google" (click)="googleLogin()">
+        {{ translateService.translate('AUTH.SOCIAL.GOOGLE') }}
+      </button>
+
+      <button type="button" class="social facebook" (click)="facebookLogin()">
+        {{ translateService.translate('AUTH.SOCIAL.FACEBOOK') }}
+      </button>
     </div>
 
     <p class="terms">
-      By signing up, you agree to our
-      <a>Terms of Service</a> and
-      <a>Privacy Policy</a>
+      {{ translateService.translate('AUTH.TERMS.TEXT') }}
+      <a>{{ translateService.translate('AUTH.TERMS.TOS') }}</a>
+      {{ translateService.translate('AUTH.TERMS.AND') }}
+      <a>{{ translateService.translate('AUTH.TERMS.PRIVACY') }}</a>
     </p>
   </div>
 </div>

@@ -1,8 +1,9 @@
 import { CommonModule } from '@angular/common';
-import { Component } from '@angular/core';
+import { Component, OnInit } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { Router } from '@angular/router';
 import { ModalInformation } from '../../../shared/modal-information/modal-information';
+import { LanguageService } from '../../../../services/languages/language-service';
 
 @Component({
   selector: 'app-login-form',
@@ -10,8 +11,8 @@ import { ModalInformation } from '../../../shared/modal-information/modal-inform
   templateUrl: './login-form.html',
   styleUrl: './login-form.css',
 })
-export class LoginForm {
-  constructor(private router: Router) {}
+export class LoginForm implements OnInit {
+  constructor(private router: Router, public translateService: LanguageService) {}
   email: string = '';
   password: string = '';
   fullName: string = '';
@@ -51,5 +52,17 @@ export class LoginForm {
 
   openModal() {
     this.showModal = true;
+  }
+
+  //
+
+  ngOnInit() {
+    this.translateService.loadTranslations('en');
+  }
+
+  toggleLanguage() {
+    const nextLang = this.translateService.currentLanguage === 'en' ? 'es' : 'en';
+
+    this.translateService.loadTranslations(nextLang);
   }
 }

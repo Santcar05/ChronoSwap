@@ -1,28 +1,35 @@
 <section class="how-works-section">
-  <h5>SIMPLE PROCESS</h5>
-  <h2>How It Works</h2>
+  <h5>
+    {{ translateService.translate('HOW_WORKS.BADGE') }}
+  </h5>
+
+  <h2>
+    {{ translateService.translate('HOW_WORKS.TITLE') }}
+  </h2>
+
   <p class="description">
-    Learning and sharing skills is easy with our time banking system. Follow these simple steps to
-    get started.
+    {{ translateService.translate('HOW_WORKS.DESCRIPTION') }}
   </p>
 
   <div class="process-card-container">
     <app-process-card
       step="1"
-      title="Offer a Skill"
-      description="List what you can teach. Whether it’s guitar lessons, coding help, or gardening tips. For every hour you spend teaching, you earn one time credit."
+      [title]="translateService.translate('HOW_WORKS.STEPS.1.TITLE')"
+      [description]="translateService.translate('HOW_WORKS.STEPS.1.DESCRIPTION')"
       icon="handshake"
     ></app-process-card>
+
     <app-process-card
       step="2"
-      title="Find a Student"
-      description="Browse through a variety of skills offered by our community members. Use your earned time credits to book lessons with others. It's that simple!"
+      [title]="translateService.translate('HOW_WORKS.STEPS.2.TITLE')"
+      [description]="translateService.translate('HOW_WORKS.STEPS.2.DESCRIPTION')"
       icon="handshake"
     ></app-process-card>
+
     <app-process-card
       step="3"
-      title="Get Paid"
-      description="After completing a lesson, both teachers and students rate each other. This helps maintain a trustworthy community and ensures quality learning experiences."
+      [title]="translateService.translate('HOW_WORKS.STEPS.3.TITLE')"
+      [description]="translateService.translate('HOW_WORKS.STEPS.3.DESCRIPTION')"
       icon="handshake"
     ></app-process-card>
   </div>
