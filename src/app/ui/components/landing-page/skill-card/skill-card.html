@@ -1,0 +1,34 @@
+<div class="skill-card">
+  <!-- Header -->
+  <div class="card-header">
+    <div class="icon-wrapper">
+      <span class="icon">{{ icon }}</span>
+    </div>
+
+    <span class="category">
+      {{ category | uppercase }}
+    </span>
+  </div>
+
+  <!-- Content -->
+  <h3 class="title">{{ title }}</h3>
+
+  <p class="description">
+    {{ description }}
+  </p>
+
+  <div class="divider"></div>
+
+  <!-- Footer -->
+  <div class="card-footer">
+    <div class="community">
+      <span class="community-label">COMMUNITY</span>
+      <div class="community-value">
+        <span class="community-icon">👤</span>
+        <span>{{ communityCount }} Offering</span>
+      </div>
+    </div>
+
+    <div class="arrow">→</div>
+  </div>
+</div>

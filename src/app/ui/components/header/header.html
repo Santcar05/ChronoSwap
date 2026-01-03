@@ -1,0 +1,38 @@
+<nav>
+  <div class="logo-container">
+    <img src="logo.svg" alt="ChronoSwap LOGO" id="logo" />
+    <h1>ChronoSwap</h1>
+  </div>
+
+  <ul>
+    <li>
+      <a routerLink="/">{{ translateService.translate('NAV.HOME') }}</a>
+    </li>
+
+    <li>
+      <a routerLink="/about">{{ translateService.translate('NAV.ABOUT') }}</a>
+    </li>
+
+    <!-- Language switch -->
+    <li>
+      <button type="button" class="language-btn" (click)="toggleLanguage()">
+        {{ translateService.translate('NAV.LANGUAGE') }}
+      </button>
+    </li>
+
+    <!-- Auth buttons -->
+    <li>
+      <app-primary-button
+        [content]="translateService.translate('NAV.LOGIN')"
+        route="/login"
+      ></app-primary-button>
+    </li>
+
+    <li>
+      <app-secondary-button
+        [content]="translateService.translate('NAV.SIGNUP')"
+        route="/signup"
+      ></app-secondary-button>
+    </li>
+  </ul>
+</nav>

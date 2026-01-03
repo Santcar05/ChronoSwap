@@ -1,1 +1,48 @@
 /* You can add global styles to this file, and also import other style files */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Lexend';
+}
+
+.dots-background {
+  position: relative;
+  width: 100%;
+  height: 100%;
+
+  background-color: #1e5bd9;
+
+  /* Dots */
+  background-image: radial-gradient(rgba(255, 255, 255, 0.25) 1px, transparent 1px);
+  background-size: 24px 24px;
+
+  animation: dots-pulse 6s ease-in-out infinite;
+
+  transition: animation-duration 0.4s ease;
+}
+
+/* Animación base (respiración) */
+/*
+@keyframes dots-pulse {
+  0% {
+    background-size: 22px 22px;
+    background-position: 0 0;
+  }
+  50% {
+    background-size: 26px 26px;
+    background-position: 12px 12px;
+  }
+  100% {
+    background-size: 22px 22px;
+    background-position: 0 0;
+  }
+}
+  */
+
+/* Hover: efecto más intenso */
+/*
+.dots-background:hover {
+  animation-duration: 2.5s;
+}
+  */

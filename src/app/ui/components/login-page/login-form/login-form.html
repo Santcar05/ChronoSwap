@@ -1,0 +1,84 @@
+<div class="auth-wrapper">
+  <div class="auth-card">
+    <!-- Tabs -->
+    <div class="tabs">
+      <button type="button" [class.active]="!isLogin" (click)="toggle('signup')">Sign Up</button>
+
+      <button type="button" [class.active]="isLogin" (click)="toggle('login')">Log In</button>
+
+      <span class="indicator" [class.right]="isLogin"></span>
+    </div>
+
+    <!-- Content -->
+    <div class="content">
+      <!-- ================= SIGN UP ================= -->
+      <form class="form signup" [class.active]="!isLogin">
+        <h2>Create Account</h2>
+        <p>Join the community and start swapping.</p>
+
+        <div class="input-group">
+          <span class="icon">👤</span>
+          <input type="text" name="signupFullName" placeholder="Full Name" [(ngModel)]="fullName" />
+        </div>
+
+        <div class="input-group">
+          <span class="icon">✉️</span>
+          <input type="email" name="signupEmail" placeholder="Email Address" [(ngModel)]="email" />
+        </div>
+
+        <div class="input-group">
+          <span class="icon">🔒</span>
+          <input
+            type="password"
+            name="signupPassword"
+            placeholder="Password"
+            [(ngModel)]="password"
+          />
+        </div>
+
+        <button type="button" class="primary-btn" (click)="signup()">Sign Up →</button>
+      </form>
+
+      <!-- ================= LOGIN ================= -->
+      <form class="form login" [class.active]="isLogin">
+        <h2>Welcome Back</h2>
+        <p>Log in to continue swapping.</p>
+
+        <div class="input-group">
+          <span class="icon">✉️</span>
+          <input type="email" name="loginEmail" placeholder="Email Address" [(ngModel)]="email" />
+        </div>
+
+        <div class="input-group">
+          <span class="icon">🔒</span>
+          <input
+            type="password"
+            name="loginPassword"
+            placeholder="Password"
+            [(ngModel)]="password"
+          />
+        </div>
+
+        <a class="forgot">Forgot?</a>
+
+        <button type="button" class="primary-btn" (click)="login()">Log In →</button>
+      </form>
+    </div>
+
+    <!-- Social -->
+    <div class="divider">OR CONTINUE WITH</div>
+
+    <div class="socials">
+      <button type="button" class="social google" (click)="googleLogin()">Google</button>
+      <button type="button" class="social facebook" (click)="facebookLogin()">Facebook</button>
+    </div>
+
+    <p class="terms">
+      By signing up, you agree to our
+      <a>Terms of Service</a> and
+      <a>Privacy Policy</a>
+    </p>
+  </div>
+</div>
+
+<app-modal-information *ngIf="showModal" (close)="showModal = false"></app-modal-information>

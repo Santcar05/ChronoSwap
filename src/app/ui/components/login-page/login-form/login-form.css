@@ -1,0 +1,230 @@
+/* Layout */
+.auth-wrapper {
+  width: 100%;
+  height: calc(100dvh - 10dvh);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f5f7ff;
+}
+
+.auth-card {
+  width: 600px;
+  background: white;
+  border-radius: 18px;
+  padding: 1.5rem;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.12);
+  animation: fadeIn 0.8s ease;
+}
+
+/* Tabs */
+.tabs {
+  position: relative;
+  display: flex;
+  background: #f1f2ff;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 0.75rem;
+  font-weight: 600;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 1;
+  color: #666;
+  transition: color 0.3s;
+}
+
+.tabs button.active {
+  color: #1f2cff;
+}
+
+.tabs .indicator {
+  position: absolute;
+  width: 50%;
+  height: 100%;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease;
+  z-index: 0;
+}
+
+.tabs .indicator.right {
+  transform: translateX(100%);
+}
+
+/* Forms container */
+.content {
+  position: relative;
+  height: 380px;
+  margin-top: 1.5rem;
+  overflow: hidden;
+}
+
+/* Form base */
+.form {
+  position: absolute;
+  width: 100%;
+  top: 0;
+  left: 0;
+  transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  opacity: 0;
+  transform: translateX(-100%);
+  padding: 20px;
+  pointer-events: none;
+}
+
+/* Signup visible por defecto */
+.form.signup {
+  transform: translateX(100%);
+}
+
+.form.signup.active {
+  transform: translateX(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Login oculto por defecto */
+.form.login {
+  transform: translateX(100%);
+}
+
+.form.login.active {
+  transform: translateX(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.form h2 {
+  margin-bottom: 0.5rem;
+  color: #1a1a1a;
+}
+
+.form p {
+  margin-bottom: 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+/* Inputs */
+.input-group {
+  display: flex;
+  align-items: center;
+  background: #f6f7ff;
+  border-radius: 12px;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  transition: box-shadow 0.3s;
+}
+
+.input-group:focus-within {
+  box-shadow: 0 0 0 2px #1f2cff;
+}
+
+.input-group .icon {
+  margin-right: 0.5rem;
+  font-size: 1.2rem;
+}
+
+.input-group input {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.forgot {
+  display: block;
+  text-align: right;
+  font-size: 0.85rem;
+  color: #1f2cff;
+  margin-top: -0.5rem;
+  margin-bottom: 0.5rem;
+  cursor: pointer;
+}
+
+/* Buttons */
+.primary-btn {
+  width: 100%;
+  margin-top: 1rem;
+  padding: 0.9rem;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(135deg, #1f2cff, #4b5cff);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+  font-size: 1rem;
+}
+
+.primary-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 25px rgba(31, 44, 255, 0.4);
+}
+
+/* Social */
+.divider {
+  text-align: center;
+  margin: 1.5rem 0;
+  font-size: 0.75rem;
+  color: #aaa;
+  font-weight: 500;
+}
+
+.socials {
+  display: flex;
+  gap: 1rem;
+}
+
+.socials .social {
+  flex: 1;
+  padding: 0.7rem;
+  border-radius: 999px;
+  border: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+  font-weight: 500;
+}
+
+.socials .social:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Footer */
+.terms {
+  font-size: 0.75rem;
+  text-align: center;
+  margin-top: 1rem;
+  color: #666;
+}
+
+.terms a {
+  color: #1f2cff;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.terms a:hover {
+  text-decoration: underline;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

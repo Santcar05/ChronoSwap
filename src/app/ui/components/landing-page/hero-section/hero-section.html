@@ -1,0 +1,40 @@
+<section class="hero-section">
+  <div class="global-container">
+    <div class="container">
+      <div class="community-container">
+        <div class="content">
+          <div class="badge">
+            <span class="material-symbols-outlined badge-icon">verified</span>
+            <span>Community First</span>
+          </div>
+        </div>
+      </div>
+      <h1>Exchange Time.</h1>
+      <h1 class="blue-h1">Share Talent.</h1>
+      <h1>Grow Together.</h1>
+
+      <h2>
+        Join a community of like-minded individuals who share a passion for learning and sharing
+        their knowledge. Discover new skills, connect with others, and grow together.
+      </h2>
+      <div class="buttons-container">
+        <app-special-button
+          content="Start Swapping"
+          route="/start-swapping"
+          (click)="navigateSwapping()"
+        ></app-special-button>
+        <app-disabled-special-button
+          content="How It Works"
+          route="/how-it-works"
+          (click)="navigateHowItWorks()"
+        ></app-disabled-special-button>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="image-hero-container">
+        <img src="hero-image.png" alt="" />
+      </div>
+    </div>
+  </div>
+</section>

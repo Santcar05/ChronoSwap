@@ -1,0 +1,28 @@
+<section class="popular-skills-section">
+  <h2>Explore In-Demand Skills</h2>
+  <p class="description">
+    Discover a variety of skills that our community members are eager to learn and share.
+  </p>
+  <div class="skills-carousel">
+    <button class="nav-btn left" (click)="prev()">‹</button>
+
+    <div class="carousel-viewport">
+      <div
+        class="carousel-track"
+        [style.transform]="'translateX(-' + currentIndex * (100 / visibleCards) + '%)'"
+      >
+        <div class="carousel-slide" *ngFor="let skill of skills">
+          <app-skill-card
+            [category]="skill.category"
+            [title]="skill.title"
+            [description]="skill.description"
+            [communityCount]="skill.communityCount"
+            [icon]="skill.icon"
+          ></app-skill-card>
+        </div>
+      </div>
+    </div>
+
+    <button class="nav-btn right" (click)="next()">›</button>
+  </div>
+</section>

@@ -1,0 +1,91 @@
+.process-card {
+  position: relative;
+  max-width: 420px;
+  padding: 36px 32px 40px;
+
+  background: #f9f9fc;
+  border-radius: 28px;
+  border: 2px solid #d4d6f0;
+
+  box-shadow: 0 20px 40px rgba(26, 86, 219, 0.08), inset 0 0 0 1px rgba(255, 255, 255, 0.6);
+
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+/* Hover lift */
+.process-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 30px 60px rgba(26, 86, 219, 0.16), inset 0 0 0 1px rgba(255, 255, 255, 0.8);
+  border-color: #a5b4fc;
+}
+
+/* Icon circle */
+.icon-wrapper {
+  width: 64px;
+  height: 64px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: radial-gradient(circle at top left, #e0ecff, #dbeafe);
+
+  border-radius: 50%;
+  margin-bottom: 28px;
+
+  box-shadow: 0 10px 25px rgba(26, 86, 219, 0.25);
+
+  animation: float 4s ease-in-out infinite;
+}
+
+/* Icon */
+.icon {
+  font-size: 32px;
+  color: #1a56db;
+}
+
+/* Title */
+.title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #0e0e1b;
+  margin-bottom: 16px;
+}
+
+/* Description */
+.description {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: #4b5563;
+}
+
+/* Glow border on hover */
+.process-card::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border-radius: 30px;
+
+  background: linear-gradient(120deg, transparent, rgba(99, 102, 241, 0.4), transparent);
+
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.process-card:hover::before {
+  opacity: 1;
+}
+
+/* Floating animation */
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
