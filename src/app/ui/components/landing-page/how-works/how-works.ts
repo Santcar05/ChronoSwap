@@ -10,7 +10,7 @@ import { LanguageService } from '../../../../services/languages/language-service
   styleUrl: './how-works.css',
 })
 export class HowWorks implements OnInit {
-  constructor(private translateService: LanguageService) {}
+  constructor(public translateService: LanguageService) {}
   ngOnInit() {
     this.translateService.loadTranslations('en');
   }

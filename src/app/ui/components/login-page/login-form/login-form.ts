@@ -4,6 +4,7 @@ import { FormsModule } from '@angular/forms';
 import { Router } from '@angular/router';
 import { ModalInformation } from '../../../shared/modal-information/modal-information';
 import { LanguageService } from '../../../../services/languages/language-service';
+import { PostUserUseCase } from '../../../../domain/usecase/users/PostUserUseCase';
 
 @Component({
   selector: 'app-login-form',
@@ -12,7 +13,11 @@ import { LanguageService } from '../../../../services/languages/language-service
   styleUrl: './login-form.css',
 })
 export class LoginForm implements OnInit {
-  constructor(private router: Router, public translateService: LanguageService) {}
+  constructor(
+    private router: Router,
+    public translateService: LanguageService,
+    private postUserUseCase: PostUserUseCase
+  ) {}
   email: string = '';
   password: string = '';
   fullName: string = '';
@@ -34,6 +39,22 @@ export class LoginForm implements OnInit {
   signup() {
     // Lógica de signup aquí
     console.log('Signing up with', this.fullName, this.email, this.password);
+    this.postUserUseCase
+      .execute({
+        fullName: this.fullName,
+        email: this.email,
+        password: this.password,
+      })
+      .subscribe({
+        next: (user) => {
+          console.log('User created:', user);
+          this.showModal = true;
+        },
+        error: (error) => {
+          console.error('Error creating user:', error);
+        },
+      });
+
     // Después de registrarse, redirigir al usuario a la página de inicio de sesión
     //this.router.navigate(['/home']);
     this.showModal = true;

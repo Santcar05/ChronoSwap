@@ -12,7 +12,7 @@ import { LanguageService } from '../../../../services/languages/language-service
   styleUrl: './hero-section.css',
 })
 export class HeroSection implements OnInit {
-  constructor(private router: Router, private translateService: LanguageService) {}
+  constructor(private router: Router, public translateService: LanguageService) {}
   showModal = false;
 
   openModal() {
