@@ -1,0 +1,30 @@
+<div class="home-page-container">
+  <app-home-hero-section></app-home-hero-section>
+  <app-cards-resume-section></app-cards-resume-section>
+  <div class="divider">
+    <div class="left-content">
+      <app-active-swaps-section></app-active-swaps-section>
+      <app-recommended-skills-section></app-recommended-skills-section>
+    </div>
+    <div class="right-content">
+      <div class="actions">
+        <app-action-card
+          icon="plus.png"
+          label="New Request"
+          [dashed]="true"
+          (action)="createRequest()"
+        />
+
+        <app-action-card icon="history.png" label="History" (action)="goToHistory()" />
+      </div>
+      <!-- Top Neighbors Card -->
+      <app-top-neighbors-card
+        [neighbors]="[
+          { avatar: 'avatar.png', name: 'David K.', skill: 'Tech Support Expert', hours: 40 },
+          { avatar: 'avatar.png', name: 'Maria S.', skill: 'Language Tutor', hours: 32 },
+          { avatar: 'avatar.png', name: 'James L.', skill: 'Handyman', hours: 28 }
+        ]"
+      />
+    </div>
+  </div>
+</div>

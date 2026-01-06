@@ -1,0 +1,43 @@
+<nav>
+  <div class="logo-container">
+    <img src="logo.svg" alt="ChronoSwap LOGO" id="logo" />
+    <h1>ChronoSwap</h1>
+  </div>
+
+  <ul>
+    <li>
+      <a routerLink="/">{{ translateService.translate('USERHEADER.DISCOVER') }}</a>
+    </li>
+
+    <li>
+      <a routerLink="/about">{{ translateService.translate('USERHEADER.MY_EXCHANGES') }}</a>
+    </li>
+
+    <li>
+      <a routerLink="/about">{{ translateService.translate('USERHEADER.MESSAGES') }}</a>
+    </li>
+    <li>
+      <a routerLink="/about">{{ translateService.translate('USERHEADER.COMMUNITIES') }}</a>
+    </li>
+    <li>
+      <a routerLink="/about">{{ translateService.translate('USERHEADER.CREDITS') }}</a>
+    </li>
+
+    <!-- Language switch -->
+    <li>
+      <button type="button" class="language-btn" (click)="toggleLanguage()">
+        {{ translateService.translate('NAV.LANGUAGE') }}
+      </button>
+    </li>
+
+    <!-- Post an Skill-->
+    <li>
+      <app-primary-button
+        [content]="translateService.translate('USERHEADER.POST_SKILL')"
+        route="/post-skill"
+      ></app-primary-button>
+    </li>
+
+    <!-- User Icon -->
+  </ul>
+</nav>

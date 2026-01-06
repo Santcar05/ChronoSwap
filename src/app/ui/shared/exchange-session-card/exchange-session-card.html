@@ -1,0 +1,34 @@
+<div class="session-card">
+  <!-- Left -->
+  <div class="left">
+    <img [src]="avatar" class="avatar" alt="User avatar" />
+
+    <div class="info">
+      <h3>{{ title }}</h3>
+      <p>{{ subtitle }}</p>
+    </div>
+  </div>
+
+  <!-- Right -->
+  <div class="right">
+    <!-- STATUS -->
+    <span
+      class="status"
+      [class.scheduled]="status === 'scheduled'"
+      [class.pending]="status === 'pending'"
+    >
+      {{ status === 'scheduled' ? 'Scheduled' : 'Pending Approval' }}
+    </span>
+
+    <!-- ACTIONS -->
+    <ng-container *ngIf="status === 'scheduled'">
+      <button class="icon-btn" (click)="chat.emit()">💬</button>
+      <button class="icon-btn" (click)="video.emit()">📹</button>
+    </ng-container>
+
+    <ng-container *ngIf="status === 'pending'">
+      <button class="accept-btn" (click)="accept.emit()">Accept</button>
+      <button class="decline-btn" (click)="decline.emit()">Decline</button>
+    </ng-container>
+  </div>
+</div>

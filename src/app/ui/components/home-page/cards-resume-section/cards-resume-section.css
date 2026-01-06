@@ -1,0 +1,19 @@
+.cards-resume-section {
+  width: 100%;
+  height: 25dvh;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+app-skillcoin-balance-card {
+  width: 100%;
+  height: 100%;
+}
+
+app-pending-requests-card {
+  width: 100%;
+  height: 100%;
+}

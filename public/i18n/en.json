@@ -165,5 +165,18 @@
       "SOFTWARE_DEV": "Master the art of software development and create innovative solutions.",
       "PHOTOGRAPHY": "Capture stunning photos and learn the essentials of photography."
     }
+  },
+  "USERHEADER": {
+    "DISCOVER": "Discover",
+    "MY_EXCHANGES": "My Exchanges",
+    "MESSAGES": "Messages",
+    "COMMUNITIES": "Communities",
+    "CREDITS": "Credits",
+    "POST_SKILL": "Post a Skill"
+  },
+  "HOME": {
+    "TITLE": "Welcome Back! ",
+    "DESCRIPTION": "Discover skills, share your knowledge, and grow together through time-based exchanges.",
+    "REQUEST_SKILL": "Request a Skill"
   }
 }

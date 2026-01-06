@@ -5,6 +5,7 @@ import { Router } from '@angular/router';
 import { ModalInformation } from '../../../shared/modal-information/modal-information';
 import { LanguageService } from '../../../../services/languages/language-service';
 import { PostUserUseCase } from '../../../../domain/usecase/users/PostUserUseCase';
+import { LoginUseCase } from '../../../../domain/usecase/users/LoginUseCase';
 
 @Component({
   selector: 'app-login-form',
@@ -16,7 +17,8 @@ export class LoginForm implements OnInit {
   constructor(
     private router: Router,
     public translateService: LanguageService,
-    private postUserUseCase: PostUserUseCase
+    private postUserUseCase: PostUserUseCase,
+    private loginUseCase: LoginUseCase
   ) {}
   email: string = '';
   password: string = '';
@@ -34,7 +36,22 @@ export class LoginForm implements OnInit {
   login() {
     // Lógica de login aquí
     console.log('Logging in with', this.email, this.password);
-    this.showModal = true;
+    //this.showModal = true;
+    this.loginUseCase.execute(this.email, this.password).subscribe({
+      next: (user) => {
+        if (user) {
+          console.log('Login successful:', user);
+          // Redirigir al usuario a la página de inicio después del login exitoso
+          this.router.navigate(['/home']);
+        } else {
+          console.log('Invalid credentials');
+        }
+      },
+      error: (error) => {
+        console.error('Error logging in:', error);
+        this.showModal = true;
+      },
+    });
   }
   signup() {
     // Lógica de signup aquí

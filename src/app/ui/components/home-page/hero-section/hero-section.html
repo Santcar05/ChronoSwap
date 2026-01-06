@@ -1,0 +1,12 @@
+<section class="hero-section">
+  <div>
+    <h2>{{ translateService.translate('HOME.TITLE') }}</h2>
+    <p>{{ translateService.translate('HOME.DESCRIPTION') }}</p>
+  </div>
+  <div class="button-container">
+    <app-primary-button
+      [content]="translateService.translate('HOME.REQUEST_SKILL')"
+      route="/request-skill"
+    ></app-primary-button>
+  </div>
+</section>

@@ -1,2 +1,7 @@
-<app-header></app-header>
+<!-- Header público -->
+<app-header *ngIf="!authState.user()"></app-header>
+
+<!-- Header usuario loggeado -->
+<app-user-header *ngIf="authState.user()"></app-user-header>
+
 <router-outlet></router-outlet>

@@ -1,0 +1,16 @@
+<div class="card">
+  <h3>Top Neighbors</h3>
+
+  <div class="neighbor" *ngFor="let n of neighbors">
+    <img [src]="n.avatar" class="avatar" />
+
+    <div class="info">
+      <strong>{{ n.name }}</strong>
+      <span>{{ n.skill }}</span>
+    </div>
+
+    <span class="hours">+{{ n.hours }} Hrs</span>
+  </div>
+
+  <button class="cta">View Leaderboard</button>
+</div>

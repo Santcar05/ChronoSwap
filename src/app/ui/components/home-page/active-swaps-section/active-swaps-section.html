@@ -1,0 +1,24 @@
+<section class="active-swaps-section">
+  <div class="title-container">
+    <h2>Active Swaps</h2>
+    <h4>View all</h4>
+  </div>
+  <div>
+    <app-exchange-session-card
+      avatar="avatar.png"
+      title="Python Tutoring with Sarah"
+      subtitle="Tomorrow, 3:00 PM • 1.5 Hours"
+      status="scheduled"
+      (chat)="openChat()"
+      (video)="startVideoCall()"
+    ></app-exchange-session-card>
+    <app-exchange-session-card
+      avatar="avatar.png"
+      title="Gardening Help for Jessica"
+      subtitle="Requested 2 hours ago • 2.0 Hours"
+      status="pending"
+      (accept)="approveRequest()"
+      (decline)="rejectRequest()"
+    ></app-exchange-session-card>
+  </div>
+</section>

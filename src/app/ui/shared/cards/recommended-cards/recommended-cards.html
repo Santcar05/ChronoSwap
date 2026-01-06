@@ -1,0 +1,25 @@
+<div class="skill-card" (click)="select.emit()">
+  <!-- Image -->
+  <div class="image-container">
+    <img [src]="image" alt="Skill image" />
+
+    <div class="rating">⭐ {{ rating }}</div>
+  </div>
+
+  <!-- Content -->
+  <div class="content">
+    <h3>{{ title }}</h3>
+
+    <p class="author">
+      <span class="avatar">👤</span>
+      By {{ author }}
+    </p>
+
+    <div class="divider"></div>
+
+    <div class="footer">
+      <span class="category">{{ category }}</span>
+      <span class="price">{{ pricePerHour }} SC/hr</span>
+    </div>
+  </div>
+</div>

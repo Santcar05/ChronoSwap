@@ -1,0 +1,24 @@
+<section class="recommended-skills-section">
+  <h2>Recommended for you</h2>
+  <div class="cards">
+    <app-recommended-cards
+      image="figma.avif"
+      title="Intro to Figma Design"
+      author="Marcus D."
+      category="Design"
+      [pricePerHour]="1.0"
+      [rating]="4.9"
+      (select)="goToSkillDetail()"
+    />
+
+    <app-recommended-cards
+      image="python.avif"
+      title="Python for Data Science"
+      author="John Doe"
+      category="Data Science"
+      [pricePerHour]="1.5"
+      [rating]="4.7"
+      (select)="goToSkillDetail()"
+    />
+  </div>
+</section>

@@ -1,0 +1,17 @@
+<div class="card balance-card">
+  <div class="header">
+    <span class="icon">⭐</span>
+    <span class="title">SKILLCOIN BALANCE</span>
+  </div>
+
+  <div class="content">
+    <h1>
+      {{ balance }}
+      <span class="unit">{{ unit }}</span>
+    </h1>
+
+    <div class="badge" *ngIf="weeklyEarnings !== undefined">
+      ↗ +{{ weeklyEarnings }} earned this week
+    </div>
+  </div>
+</div>

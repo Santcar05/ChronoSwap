@@ -1,0 +1,31 @@
+.home-page-container {
+  padding: 2rem;
+  background-color: #f8f8f8fc;
+}
+
+.divider {
+  width: 100%;
+  display: flex;
+}
+
+.left-content {
+  width: 70%;
+}
+.right-content {
+  width: 30%;
+  padding: 40px;
+  gap: 40px;
+  display: flex;
+  flex-direction: column;
+}
+
+.actions {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
+
+app-action-card {
+  flex: 1;
+}
