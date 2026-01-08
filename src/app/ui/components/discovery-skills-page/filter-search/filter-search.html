@@ -1,0 +1,16 @@
+<section class="filter-search">
+  <h1 class="title">Filters</h1>
+  <p class="subtitle">Apply filters to your search</p>
+  <div class="divider">
+    <!-- Categories option-->
+    <div class="section-title">
+      <div class="options">
+        <app-category-option *ngFor="let category of categories" (select)="selectOption()">
+          <!-- Category option = icon + name-->
+          <span class="category-icon"><img src="avatar.png" alt="" /></span>
+          <span class="category-name">{{ category }}</span>
+        </app-category-option>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,24 @@
+<div class="skill-card">
+  <!-- Image -->
+  <div class="image-container">
+    <img [src]="image" alt="Skill image" />
+
+    <span class="credit-badge">{{ credits }}</span>
+  </div>
+
+  <!-- Content -->
+  <div class="content">
+    <div class="providers">{{ userName }}</div>
+
+    <h3 class="title">{{ title }}</h3>
+
+    <div class="footer">
+      <div class="rating">
+        ⭐ {{ rating }}
+        <span class="reviews">({{ reviews }})</span>
+      </div>
+
+      <button class="link-btn">{{ actionLabel }}</button>
+    </div>
+  </div>
+</div>

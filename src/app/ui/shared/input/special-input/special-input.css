@@ -1,0 +1,77 @@
+.input-wrapper {
+  position: relative;
+  width: 100%;
+  margin-bottom: 1.5rem;
+}
+
+/* Input */
+input {
+  width: 100%;
+  padding: 1.1rem 1rem;
+  padding-left: 2.5rem;
+  border-radius: 14px;
+  border: 2px solid #e5e7eb;
+  outline: none;
+  font-size: 1rem;
+  transition: all 0.25s ease;
+  background: #fff;
+}
+
+/* Icon */
+.icon {
+  position: absolute;
+  left: 0.9rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.2rem;
+  opacity: 0.7;
+}
+
+/* Label */
+label {
+  position: absolute;
+  left: 2.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #9ca3af;
+  font-size: 0.9rem;
+  pointer-events: none;
+  transition: all 0.25s ease;
+  background: white;
+  padding: 0 0.25rem;
+}
+
+/* Floating */
+.input-wrapper.focused label,
+.input-wrapper.has-value label {
+  top: -0.5rem;
+  font-size: 0.75rem;
+  color: #6d28d9;
+}
+
+/* Focus */
+.input-wrapper.focused input {
+  border-color: #6d28d9;
+  box-shadow: 0 0 0 4px rgba(109, 40, 217, 0.15);
+}
+
+/* Error */
+.input-wrapper.has-error input {
+  border-color: #ef4444;
+}
+
+.input-wrapper.has-error label {
+  color: #ef4444;
+}
+
+.error-text {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 0.75rem;
+  color: #ef4444;
+}
+
+/* Smooth animation */
+.input-wrapper * {
+  transition: all 0.25s ease;
+}

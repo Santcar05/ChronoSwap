@@ -1,0 +1,25 @@
+<div
+  class="input-wrapper"
+  [class.focused]="isFocused"
+  [class.has-value]="value"
+  [class.has-error]="error"
+>
+  <!-- Icon -->
+  <span *ngIf="icon" class="icon">{{ icon }}</span>
+
+  <!-- Input -->
+  <input
+    [type]="type"
+    [placeholder]="placeholder"
+    [value]="value"
+    (input)="setValue($event)"
+    (focus)="isFocused = true"
+    (blur)="isFocused = false; onTouched()"
+  />
+
+  <!-- Floating label -->
+  <label>{{ label }}</label>
+
+  <!-- Error -->
+  <small *ngIf="error" class="error-text">{{ error }}</small>
+</div>

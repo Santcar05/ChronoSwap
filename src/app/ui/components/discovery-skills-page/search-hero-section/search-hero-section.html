@@ -1,1 +1,21 @@
-<p>search-hero-section works!</p>
+<section class="search-hero-section">
+  <div class="content">
+    <h2>{{ translateService.translate('DISCOVERY_SKILLS.SEARCH_HERO.TITLE') }}</h2>
+    <p>{{ translateService.translate('DISCOVERY_SKILLS.SEARCH_HERO.DESCRIPTION') }}</p>
+
+    <div class="search-bar">
+      <app-special-input
+        label="Search an in-demand skill"
+        type="text"
+        icon=""
+        [(ngModel)]="skill"
+      ></app-special-input>
+
+      <app-special-button
+        [content]="translateService.translate('DISCOVERY_SKILLS.SEARCH_HERO.SEARCH_BUTTON')"
+        route="/start-swapping"
+        (click)="search()"
+      ></app-special-button>
+    </div>
+  </div>
+</section>

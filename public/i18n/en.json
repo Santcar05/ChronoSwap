@@ -178,5 +178,12 @@
     "TITLE": "Welcome Back! ",
     "DESCRIPTION": "Discover skills, share your knowledge, and grow together through time-based exchanges.",
     "REQUEST_SKILL": "Request a Skill"
+  },
+  "DISCOVERY_SKILLS": {
+    "SEARCH_HERO": {
+      "TITLE": "Discover Skills",
+      "DESCRIPTION": "Discover new skills, connect with others, and grow together.",
+      "SEARCH_BUTTON": "Search Skills"
+    }
   }
 }

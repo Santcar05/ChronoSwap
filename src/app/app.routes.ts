@@ -10,6 +10,13 @@ export const routes: Routes = [
     loadComponent: () => import('./ui/pages/home-page/home-page').then((m) => m.HomePage),
   },
   {
+    path: 'discover-skills',
+    loadComponent: () =>
+      import('./ui/pages/discover-skills-page/discover-skills-page').then(
+        (m) => m.DiscoverSkillsPage
+      ),
+  },
+  {
     path: '',
     loadComponent: () => import('./ui/pages/landing-page/landing-page').then((m) => m.LandingPage),
   },
