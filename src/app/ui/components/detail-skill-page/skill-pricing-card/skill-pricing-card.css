@@ -1,0 +1,62 @@
+.pricing-card {
+  background: #fff;
+  border-radius: 24px;
+  padding: 1.5rem;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+  animation: fadeUp 0.6s ease;
+}
+
+.price {
+  margin-bottom: 1.4rem;
+}
+
+.amount {
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.coin {
+  color: #2563eb;
+  font-weight: 700;
+  margin-left: 0.4rem;
+}
+
+.unit {
+  display: block;
+  color: #94a3b8;
+  font-size: 0.85rem;
+}
+
+.primary-btn {
+  width: 100%;
+  padding: 1rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #ff7a18, #ff5722);
+  color: white;
+  font-weight: 700;
+  border: none;
+  margin-bottom: 0.8rem;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.primary-btn:hover {
+  transform: scale(1.03);
+}
+
+.secondary-btn {
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: 999px;
+  background: transparent;
+  border: 2px solid #e5e7eb;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.secure {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  color: #64748b;
+}

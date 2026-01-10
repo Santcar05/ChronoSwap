@@ -1,0 +1,32 @@
+<div class="provider-card">
+  <h5>OFFERED BY</h5>
+
+  <div class="header">
+    <div class="avatar"></div>
+    <div>
+      <h3>{{ name }}</h3>
+      <p>{{ role }}</p>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div>
+      <strong>{{ successRate }}%</strong>
+      <span>Job Success</span>
+    </div>
+    <div>
+      <strong>{{ exchanges }}</strong>
+      <span>Exchanges</span>
+    </div>
+    <div>
+      <strong>{{ responseTime }}</strong>
+      <span>Avg Response</span>
+    </div>
+  </div>
+
+  <div class="availability">
+    <span *ngFor="let a of availability">{{ a }}</span>
+  </div>
+
+  <a class="profile-link">View Full Profile</a>
+</div>

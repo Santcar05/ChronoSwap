@@ -17,6 +17,11 @@ export const routes: Routes = [
       ),
   },
   {
+    path: 'detail-skill/:id',
+    loadComponent: () =>
+      import('./ui/pages/detail-skill-page/detail-skill-page').then((m) => m.DetailSkillPage),
+  },
+  {
     path: '',
     loadComponent: () => import('./ui/pages/landing-page/landing-page').then((m) => m.LandingPage),
   },

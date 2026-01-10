@@ -1,0 +1,28 @@
+<section class="main-info-detail-skill-section">
+  <h1 class="title">{{ skill.title }}</h1>
+  <div class="features-container">
+    <span class="feature" *ngFor="let feature of skill.features">{{ feature }}</span>
+  </div>
+  <img src="figma.avif" alt="" />
+  <h5 class="subtitle">About this skill</h5>
+  <p>{{ skill.description }}</p>
+
+  <!-- Prerequisites -->
+  <h5 class="subtitle">Prerequisites</h5>
+  <ul class="prerequisites-list">
+    <li
+      class="prerequisite-item"
+      *ngFor="let prerequisite of skill.prerequisites; let i = index"
+      [style.animationDelay]="i * 80 + 'ms'"
+    >
+      <span class="check-icon">✔</span>
+      <span class="text">{{ prerequisite }}</span>
+    </li>
+  </ul>
+
+  <!-- Reviews -->
+  <h5 class="subtitle">Reviews</h5>
+  <!--
+  <app-review-card *ngFor="let review of skill.reviews" [review]="review"></app-review-card>
+  -->
+</section>
