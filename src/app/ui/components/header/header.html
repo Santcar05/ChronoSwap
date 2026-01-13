@@ -9,10 +9,6 @@
       <a routerLink="/">{{ translateService.translate('NAV.HOME') }}</a>
     </li>
 
-    <li>
-      <a routerLink="/about">{{ translateService.translate('NAV.ABOUT') }}</a>
-    </li>
-
     <!-- Language switch -->
     <li>
       <button type="button" class="language-btn" (click)="toggleLanguage()">
@@ -27,12 +23,13 @@
         route="/login"
       ></app-primary-button>
     </li>
-
+    <!--
     <li>
       <app-secondary-button
         [content]="translateService.translate('NAV.SIGNUP')"
         route="/signup"
       ></app-secondary-button>
     </li>
+-->
   </ul>
 </nav>

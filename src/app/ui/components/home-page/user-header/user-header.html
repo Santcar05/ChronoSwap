@@ -5,22 +5,23 @@
   </div>
 
   <ul>
+    <!-- Navigation Links -->
     <li>
-      <a routerLink="/">{{ translateService.translate('USERHEADER.DISCOVER') }}</a>
+      <a routerLink="/home">{{ translateService.translate('USERHEADER.HOME') }}</a>
+    </li>
+    <li>
+      <a routerLink="/discover-skills">{{ translateService.translate('USERHEADER.DISCOVER') }}</a>
     </li>
 
     <li>
-      <a routerLink="/about">{{ translateService.translate('USERHEADER.MY_EXCHANGES') }}</a>
+      <a routerLink="/my-exchanges">{{ translateService.translate('USERHEADER.MY_EXCHANGES') }}</a>
     </li>
 
-    <li>
-      <a routerLink="/about">{{ translateService.translate('USERHEADER.MESSAGES') }}</a>
-    </li>
     <li>
       <a routerLink="/about">{{ translateService.translate('USERHEADER.COMMUNITIES') }}</a>
     </li>
     <li>
-      <a routerLink="/about">{{ translateService.translate('USERHEADER.CREDITS') }}</a>
+      <a routerLink="/profile">{{ translateService.translate('USERHEADER.PROFILE') }}</a>
     </li>
 
     <!-- Language switch -->
@@ -30,11 +31,12 @@
       </button>
     </li>
 
-    <!-- Post an Skill-->
+    <!-- Log out button -->
     <li>
       <app-primary-button
-        [content]="translateService.translate('USERHEADER.POST_SKILL')"
-        route="/post-skill"
+        [content]="translateService.translate('USERHEADER.LOGOUT')"
+        route="/logout"
+        (click)="logout()"
       ></app-primary-button>
     </li>
 

@@ -1,0 +1,123 @@
+.chat-room {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #f8faff;
+
+  overflow: hidden;
+}
+
+/* HEADER */
+.chat-header {
+  padding: 1rem 1.2rem;
+  background: linear-gradient(135deg, #1a56db, #4f7cff);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.skill {
+  font-size: 0.8rem;
+  opacity: 0.9;
+}
+
+.action-btn {
+  background: transparent;
+  border: none;
+  font-size: 1.4rem;
+  color: white;
+  cursor: pointer;
+}
+
+/* MESSAGES */
+.messages {
+  flex: 1;
+  padding: 1rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.message {
+  display: flex;
+  animation: fadeInUp 0.25s ease;
+}
+
+.message.me {
+  justify-content: flex-end;
+}
+
+.bubble {
+  max-width: 70%;
+  padding: 0.7rem 1rem;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  position: relative;
+}
+
+.message.me .bubble {
+  background: #1a56db;
+  color: white;
+}
+
+.time {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 0.7rem;
+  opacity: 0.6;
+  text-align: right;
+}
+
+/* INPUT */
+.chat-input {
+  padding: 0.8rem;
+  display: flex;
+  gap: 0.6rem;
+  background: #ffffff;
+  border-top: 1px solid #e5e9f5;
+}
+
+.chat-input input {
+  flex: 1;
+  border: none;
+  padding: 0.7rem 1rem;
+  border-radius: 999px;
+  background: #f1f4ff;
+  outline: none;
+  transition: box-shadow 0.2s ease;
+}
+
+.chat-input input:focus {
+  box-shadow: 0 0 0 2px rgba(26, 86, 219, 0.3);
+}
+
+.chat-input button {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: none;
+  background: #1a56db;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.chat-input button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(26, 86, 219, 0.4);
+}
+
+/* ANIMATION */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

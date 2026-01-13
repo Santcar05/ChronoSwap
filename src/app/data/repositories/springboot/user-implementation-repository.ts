@@ -2,9 +2,9 @@
 import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
-import { UserModel } from '../../domain/model/User';
-import { UserRepository } from '../../domain/repositories/UserRepository';
-import { UserDTO } from '../dtos/UserDTO';
+import { UserModel } from '../../../domain/model/User';
+import { UserRepository } from '../../../domain/repositories/UserRepository';
+import { UserDTO } from '../../dtos/UserDTO';
 
 @Injectable({
   providedIn: 'root',

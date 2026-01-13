@@ -1,0 +1,29 @@
+.create-skill-page {
+  padding: 20px;
+}
+.create-skill-layout {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 20px;
+}
+app-create-skill-form {
+  width: 70%;
+}
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: #6b7280;
+  margin-bottom: 2rem;
+}
+
+.recommendations {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 30%;
+}

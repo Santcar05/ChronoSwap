@@ -1,0 +1,11 @@
+<div class="chat-list">
+  <app-exchange-chat-card
+    *ngFor="let exchange of exchanges"
+    [username]="exchange.username"
+    [skill]="exchange.skill"
+    [type]="exchange.type"
+    [status]="exchange.status"
+    [credits]="exchange.credits"
+    [lastMessage]="exchange.lastMessage"
+  ></app-exchange-chat-card>
+</div>

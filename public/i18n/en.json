@@ -172,12 +172,14 @@
     "MESSAGES": "Messages",
     "COMMUNITIES": "Communities",
     "CREDITS": "Credits",
-    "POST_SKILL": "Post a Skill"
+    "POST_SKILL": "Post a Skill",
+    "PROFILE": "Profile",
+    "HOME": "Home"
   },
   "HOME": {
     "TITLE": "Welcome Back! ",
     "DESCRIPTION": "Discover skills, share your knowledge, and grow together through time-based exchanges.",
-    "REQUEST_SKILL": "Request a Skill"
+    "DISCOVER_SKILLS_BUTTON": "Discover Skills"
   },
   "DISCOVERY_SKILLS": {
     "SEARCH_HERO": {

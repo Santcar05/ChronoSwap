@@ -58,6 +58,7 @@ export class LoginForm implements OnInit {
     console.log('Signing up with', this.fullName, this.email, this.password);
     this.postUserUseCase
       .execute({
+        id: null,
         fullName: this.fullName,
         email: this.email,
         password: this.password,

@@ -1,0 +1,36 @@
+import { Skill } from '../../domain/model/Skill';
+export const SKILLS: Skill[] = [
+  {
+    id: 'skill-1',
+    name: 'Web Development with Angular',
+    category: 'Technology',
+    description: 'Learn how to build modern web applications using Angular.',
+    duration: '60 minutes',
+    level: 'Intermediate',
+    tags: ['Angular', 'TypeScript', 'Frontend'],
+    availability: ['Monday', 'Wednesday', 'Friday'],
+    preRequisites: ['Basic JavaScript', 'HTML', 'CSS'],
+  },
+  {
+    id: 'skill-2',
+    name: 'UX/UI Design Fundamentals',
+    category: 'Design',
+    description: 'Understand the principles of good UX and modern UI design.',
+    duration: '45 minutes',
+    level: 'Beginner',
+    tags: ['UX', 'UI', 'Figma'],
+    availability: ['Tuesday', 'Thursday'],
+    preRequisites: [],
+  },
+  {
+    id: 'skill-3',
+    name: 'Digital Marketing Strategy',
+    category: 'Marketing',
+    description: 'Grow your brand using SEO, ads, and content marketing.',
+    duration: '50 minutes',
+    level: 'Advanced',
+    tags: ['SEO', 'Ads', 'Content'],
+    availability: ['Saturday'],
+    preRequisites: ['Basic Marketing'],
+  },
+];

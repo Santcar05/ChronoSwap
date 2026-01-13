@@ -1,0 +1,16 @@
+<section class="create-skill-page">
+  <h1>Create a New Skill</h1>
+  <p class="subtitle">Share what you know. Earn time credits by helping others learn.</p>
+
+  <div class="create-skill-layout">
+    <app-create-skill-form></app-create-skill-form>
+    <div class="recommendations">
+      <app-create-skill-recommendations
+        *ngFor="let rec of recommendations"
+        [icon]="rec.icon"
+        [title]="rec.title"
+        [text]="rec.text"
+      ></app-create-skill-recommendations>
+    </div>
+  </div>
+</section>

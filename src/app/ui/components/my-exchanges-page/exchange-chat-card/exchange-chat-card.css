@@ -1,0 +1,74 @@
+.exchange-card {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 1rem;
+  padding: 1.2rem;
+  border-radius: 18px;
+  background: linear-gradient(180deg, #eef3ff, #f9fbff);
+  box-shadow: 0 10px 25px rgba(26, 86, 219, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  cursor: pointer;
+}
+
+.exchange-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 35px rgba(26, 86, 219, 0.15);
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  background: #1a56db;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.skill {
+  font-weight: 600;
+  color: #1a56db;
+}
+
+.message {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.badge {
+  margin-top: 0.4rem;
+  display: inline-block;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  background: #dce7ff;
+}
+
+.badge.incoming {
+  background: #e6fbe6;
+  color: #2f8f2f;
+}
+
+.status {
+  font-size: 0.75rem;
+  padding: 0.3rem 0.6rem;
+  border-radius: 999px;
+}
+
+.status.pending {
+  background: #fff3cd;
+}
+
+.status.active {
+  background: #d1e7dd;
+}
+
+.status.completed {
+  background: #e2e3e5;
+}
+
+.credits {
+  font-weight: bold;
+  margin-top: 0.4rem;
+}

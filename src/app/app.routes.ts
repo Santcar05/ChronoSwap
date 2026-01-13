@@ -22,6 +22,20 @@ export const routes: Routes = [
       import('./ui/pages/detail-skill-page/detail-skill-page').then((m) => m.DetailSkillPage),
   },
   {
+    path: 'create-skill',
+    loadComponent: () =>
+      import('./ui/pages/create-skill-page/create-skill-page').then((m) => m.CreateSkillPage),
+  },
+  {
+    path: 'profile',
+    loadComponent: () => import('./ui/pages/profile-page/profile-page').then((m) => m.ProfilePage),
+  },
+  {
+    path: 'my-exchanges',
+    loadComponent: () =>
+      import('./ui/pages/my-exchanges-page/my-exchanges-page').then((m) => m.MyExchangesPage),
+  },
+  {
     path: '',
     loadComponent: () => import('./ui/pages/landing-page/landing-page').then((m) => m.LandingPage),
   },

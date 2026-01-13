@@ -1,0 +1,32 @@
+<section class="chat-room">
+  <!-- HEADER -->
+  <header class="chat-header">
+    <div>
+      <h3>{{ username }}</h3>
+      <span class="skill">{{ skill }}</span>
+    </div>
+
+    <button class="action-btn">⋮</button>
+  </header>
+
+  <!-- MESSAGES -->
+  <div class="messages">
+    <div class="message" *ngFor="let msg of messages" [class.me]="msg.fromMe">
+      <div class="bubble">
+        {{ msg.text }}
+        <span class="time">{{ msg.time }}</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- INPUT -->
+  <footer class="chat-input">
+    <input
+      type="text"
+      placeholder="Write a message..."
+      [(ngModel)]="message"
+      (keydown.enter)="sendMessage()"
+    />
+    <button (click)="sendMessage()">➤</button>
+  </footer>
+</section>
