@@ -174,12 +174,14 @@
     "CREDITS": "Créditos",
     "POST_SKILL": "Publicar Habilidad",
     "PROFILE": "Perfil",
-    "HOME": "Inicio"
+    "HOME": "Inicio",
+    "LOGOUT": "Cerrar Sesión"
   },
   "HOME": {
     "TITLE": "Aprende. Enseña. Intercambia Tiempo.",
     "DESCRIPTION": "Descubre habilidades, comparte tu conocimiento y crece junto a otros mediante intercambios basados en tiempo.",
-    "DISCOVER_SKILLS_BUTTON": "Descubrir Habilidades"
+    "DISCOVER_SKILLS_BUTTON": "Descubrir Habilidades",
+    "POST_SKILL_BUTTON": "Publicar una Habilidad"
   },
   "DISCOVERY_SKILLS": {
     "SEARCH_HERO": {
